@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achat Ebook</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Cairo&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container fade-in">
+
+    <h2>Finalisez votre achat</h2>
+
+    <!-- Instructions -->
+    <div class="instructions">
+        <p>1️⃣ Envoyez le paiement</p>
+        <p>2️⃣ Faites une capture d’écran</p>
+        <p>3️⃣ Remplissez le formulaire</p>
+    </div>
+
+    <!-- Numéro -->
+    <div class="payment-box">
+        <p>Numéro de paiement :</p>
+
+        <div class="copy-box">
+            <span id="number">49212325</span>
+            <button onclick="copyNumber()">Copier</button>
+        </div>
+
+        <small>(Bankily / Masrvi / Sedad)</small>
+        <p id="copied-msg"></p>
+    </div>
+
+    <!-- Formulaire -->
+    <form id="form">
+
+        <input type="text" id="name" placeholder="Nom complet" required>
+        <input type="tel" id="phone" placeholder="Téléphone" required>
+        <input type="email" id="email" placeholder="Email" required>
+
+        <button type="submit" class="btn">Envoyer via WhatsApp</button>
+
+    </form>
+
+    <p class="trust">
+        Après envoi, vous serez redirigé vers WhatsApp pour envoyer votre preuve de paiement.
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
